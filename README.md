@@ -2,7 +2,7 @@
 <h1 align="center">Jano's Transfer</h1>
 <p align="center"><strong>简体中文</strong>　·　<a href="./README.en.md">English</a></p>
 <p align="center">粘贴 AI 回答或 Markdown，复制排好版的文字，或下载带公式和表格的 Word 与 PDF。<br>无需注册，文档在浏览器本地转换。</p>
-<p align="center"><a href="https://3496467457-code.github.io/Jano-s-Transfer/"><strong>打开网页版</strong></a>　·　<a href="https://3496467457-code.github.io/Jano-s-Transfer/#demo">试做实验报告</a>　·　<a href="https://3496467457-code.github.io/Jano-s-Transfer/#install">安装与离线</a>　·　<a href="./CHANGELOG.md">v2.1.1 更新记录</a></p>
+<p align="center"><a href="https://3496467457-code.github.io/Jano-s-Transfer/?lang=zh"><strong>打开网页版</strong></a>　·　<a href="https://3496467457-code.github.io/Jano-s-Transfer/?lang=zh#demo">试做实验报告</a>　·　<a href="https://3496467457-code.github.io/Jano-s-Transfer/?lang=zh#install">安装与离线</a>　·　<a href="./CHANGELOG.md">v2.2.0 更新记录</a></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="preview-dark.png">
@@ -10,6 +10,8 @@
 </picture>
 
 ## 从一段回答开始
+
+**切换语言**　点顶部的 **EN** 或 **中文**。浏览器允许存储时会记住你的选择。指定语言的分享链接仅对本次访问生效。首次访问默认跟随浏览器里优先的中文或英文，若都没有则使用中文。切换只影响界面和未编辑的示例，已输入的正文、自定义文件名和草稿均会保留。
 
 1. **粘贴原文。** 复制 AI 回答，点「粘贴」或按 Ctrl+V / ⌘V。第一次粘贴会替换初始示例。也可以拖入 `.md`、`.txt` 文件或本机图片。
 2. **整理内容。** 点「清洗」，对照「原文」和「清洗后」，确认要去掉的客套话、引用标记和多余空行，再点「应用清洗」。想合并几轮回答，先在「粘贴」旁的箭头里选「追加到末尾」。
@@ -27,7 +29,7 @@
 
 ### 试试同一条公式的三种用法
 
-复制下面的内容到[编辑器](https://3496467457-code.github.io/Jano-s-Transfer/)，在「富文本」和「纯文本」之间切换。
+复制下面的内容到[编辑器](https://3496467457-code.github.io/Jano-s-Transfer/?lang=zh)，在「富文本」和「纯文本」之间切换。
 
 ```markdown
 ## 正方形的面积
@@ -40,14 +42,14 @@
 | 5 cm | 25 cm² |
 ```
 
-「纯文本」会把 `$x^2$` 写成 x²。点公式再点「LaTeX」可得到 `x^2`。下载 Word 后，可以在公式编辑器里修改指数。[实验报告演示](https://3496467457-code.github.io/Jano-s-Transfer/#demo)还展示了分式、章节编号和三线表，演示不会改动当前文档。
+「纯文本」会把 `$x^2$` 写成 x²。点公式再点「LaTeX」可得到 `x^2`。下载 Word 后，可以在公式编辑器里修改指数。[实验报告演示](https://3496467457-code.github.io/Jano-s-Transfer/?lang=zh#demo)还展示了分式、章节编号和三线表，演示不会改动当前文档。
 
 ## 网页、表格与长文排版
 
 - **网页选区**　直接框选网页上的回答，复制到输入区。浏览器提供富文本时，Jano 会尝试还原标题、列表、代码、表格和带数学标注的公式。识别有误时点「用原文」，也可以在粘贴菜单关闭「识别网页和表格」。
 - **电子表格**　从表格软件复制至少两行两列，第一行用作表头。合并单元格会展开成普通网格，原有内容放在左上角。
 - **排版**　点「排版」选择课程论文、实验报告或英文论文等模板。可以调整字体、行距、页边距、表格样式，开启目录、页眉、页码和公式编号，再存为自己的模板。
-- **公式**　支持行内 `$…$`、`\(…\)` 和独立公式 `$$…$$`、`\[…\]`。v2.1.1 在复制富文本时会带上 LaTeX 信息，剪贴板保留这些信息时，粘回 Jano 还能继续排版。公式检查只判断格式兼容性，计算结果需自行核实。
+- **公式**　支持行内 `$…$`、`\(…\)` 和独立公式 `$$…$$`、`\[…\]`。复制富文本时会带上 LaTeX 信息，剪贴板保留这些信息时，粘回 Jano 还能继续排版。公式检查只判断格式兼容性，计算结果需自行核实。
 
 <details>
 <summary>查看实验报告的排版设置和 A4 预览</summary>
@@ -64,7 +66,7 @@
   <img src="preview-mobile-dark.png" width="30%" alt="手机深色模式">
 </p>
 
-<p align="center"><a href="https://3496467457-code.github.io/Jano-s-Transfer/"><img src="preview-phone-qr.png" width="164" alt="扫码打开 Jano's Transfer 网页版"></a><br><a href="https://3496467457-code.github.io/Jano-s-Transfer/">手机扫码或点这里打开</a></p>
+<p align="center"><a href="https://3496467457-code.github.io/Jano-s-Transfer/?lang=zh"><img src="preview-phone-qr.png" width="164" alt="扫码打开 Jano's Transfer 网页版"></a><br><a href="https://3496467457-code.github.io/Jano-s-Transfer/?lang=zh">手机扫码或点这里打开</a></p>
 
 轻点「输入」「富文本」「纯文本」「PDF」切换视图。右上角的四格图标是「工具」。要把文档发给别人，选「工具 → 分享文档」，准备好文件后点「系统分享」。如果浏览器不支持分享，可以先下载。
 
@@ -72,7 +74,7 @@
 - **安卓**　用 Chrome 打开网站，在菜单选择「安装应用」或「添加到主屏幕」。
 - **电脑**　Chrome 或 Edge 地址栏出现安装图标时可直接安装，也可以收藏网址。
 
-安装后，从图标打开一次，进入[安装与离线](https://3496467457-code.github.io/Jano-s-Transfer/#install)。显示「基础离线功能就绪」后，可断网编辑、复制和下载 Word。要离线使用 PDF，请点「下载 PDF 字体」下载两套字体，合计约 14.8 MB，等到显示「已可完全离线使用」。
+安装后，从图标打开一次，进入[安装与离线](https://3496467457-code.github.io/Jano-s-Transfer/?lang=zh#install)。显示「基础离线功能就绪」后，可断网编辑、复制和下载 Word。要离线使用 PDF，请点「下载 PDF 字体」下载两套字体，合计约 14.8 MB，等到显示「已可完全离线使用」。
 
 ## 保存与隐私
 

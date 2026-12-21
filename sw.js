@@ -1,5 +1,5 @@
 /* Generated package metadata contains public site resources only. */
-const {version,build,files}={"version":"2.1.1","build":"98bd5fc45d762f96","files":[{"name":"index.html","hash":"8fd82631453c66549daa07da1c0cbc9c4a31d10f0bbce5f086a9d7f5d3ab2389","size":779532,"font":false},{"name":"jano-192.png","hash":"412f49d88c63f9302f172ca13285021a7d5e6966b5ea573784cb01900b725f78","size":20982,"font":false},{"name":"jano-512.png","hash":"8474ae1b49eecc23854df8cb252089bf15f429b6f42ce84f947b0e6b9d15911b","size":61548,"font":false},{"name":"jano-maskable.png","hash":"89cb52fa122d55caac3f78f92a50c3374e3ec1b08284f5fc20cfe68fb08d078d","size":62158,"font":false},{"name":"apple-touch-icon.png","hash":"b8c80fd1c5e39affaafa0943292746e7814a1553c109b30628628b373ed17c8e","size":18932,"font":false},{"name":"noto-serif-sc-16cea6dd9361.bin","hash":"16cea6dd9361b861e239e8455c4da1448661316db7c22c10a4c47dc1ed193322","size":8511539,"font":true},{"name":"jano-171a494fca01.js","hash":"171a494fca015cfb58577ec8562ab0831a3943f9564318a1641b2864720a17f0","size":3567930,"font":false},{"name":"illustration-d35e87b44550.png","hash":"d35e87b4455064d1cc6592e3452a7c5eedf2418248dc02ce413ae37a0dba54fb","size":2353317,"font":false},{"name":"noto-sc-d4a1ccc43a27.bin","hash":"d4a1ccc43a2740b2d59f83b0dfa42244083dd073948a3133a6c9260ce6b3eb5d","size":6289331,"font":true},{"name":"manifest.webmanifest","hash":"fd7a79f03a95ed4d96315c4c74b7072d99051a3fca89ce2f7672644f30347a46","size":965,"font":false}]}
+const {version,build,files}={"version":"2.2.0","build":"db8984e3b76f8953","files":[{"name":"index.html","hash":"120a4581462d28e4d725a7eff38807f04ce1693f233046e297e264e7f7501f8b","size":787327,"font":false},{"name":"jano-192.png","hash":"412f49d88c63f9302f172ca13285021a7d5e6966b5ea573784cb01900b725f78","size":20982,"font":false},{"name":"jano-512.png","hash":"8474ae1b49eecc23854df8cb252089bf15f429b6f42ce84f947b0e6b9d15911b","size":61548,"font":false},{"name":"jano-maskable.png","hash":"89cb52fa122d55caac3f78f92a50c3374e3ec1b08284f5fc20cfe68fb08d078d","size":62158,"font":false},{"name":"apple-touch-icon.png","hash":"b8c80fd1c5e39affaafa0943292746e7814a1553c109b30628628b373ed17c8e","size":18932,"font":false},{"name":"noto-serif-sc-16cea6dd9361.bin","hash":"16cea6dd9361b861e239e8455c4da1448661316db7c22c10a4c47dc1ed193322","size":8511539,"font":true},{"name":"jano-3f4cee1d035e.js","hash":"3f4cee1d035e14aa46dc9b0cda66b49d711e53a5e156559b81ebee2da4af3a38","size":3613278,"font":false},{"name":"illustration-d35e87b44550.png","hash":"d35e87b4455064d1cc6592e3452a7c5eedf2418248dc02ce413ae37a0dba54fb","size":2353317,"font":false},{"name":"noto-sc-d4a1ccc43a27.bin","hash":"d4a1ccc43a2740b2d59f83b0dfa42244083dd073948a3133a6c9260ce6b3eb5d","size":6289331,"font":true},{"name":"manifest.webmanifest","hash":"fd7a79f03a95ed4d96315c4c74b7072d99051a3fca89ce2f7672644f30347a46","size":965,"font":false}]}
 const root=self.registration.scope
 const prefix='jano-transfer:'+new URL(root).pathname+'|'
 const shell=prefix+'app-'+build
@@ -77,9 +77,12 @@ self.addEventListener('fetch',event=>{
   if(req.method!=='GET'||req.headers.has('range'))return
   // Match exact, scope-relative paths. Leave other sites, arbitrary searches,
   // external links, user-created Blobs and API requests out of the app cache.
-  const file=resources.get(req.url.split('#',1)[0])
+  const key=req.url.split('#',1)[0]
+  const file=resources.get(key) || (req.mode==='navigate'&&
+    (key===root+'?lang=en'||key===root+'?lang=zh'||key===root+'index.html?lang=en'||key===root+'index.html?lang=zh')
+    ?resources.get(root):null)
   if(!file)return
-  event.respondWith(respond(file).catch(()=>new Response('离线资源尚未准备好，请联网后重试。',{
+  event.respondWith(respond(file).catch(()=>new Response('离线资源尚未准备好，请联网后重试。 Offline files are unavailable. Reconnect and try again.',{
     status:503,headers:{'Content-Type':'text/plain;charset=utf-8','Cache-Control':'no-store'}
   })))
 })
