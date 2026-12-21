@@ -1,0 +1,47 @@
+{
+  "id": "./",
+  "lang": "zh-CN",
+  "name": "Jano's Transfer",
+  "short_name": "Jano",
+  "description": "将 AI 回答和 Markdown 转为纯文本、富文本、Word 或 PDF，支持公式、插图和本机草稿。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fbf3e7",
+  "theme_color": "#fff5e4",
+  "categories": [
+    "productivity",
+    "education",
+    "utilities"
+  ],
+  "icons": [
+    {
+      "src": "./jano-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./jano-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./jano-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "使用演示",
+      "url": "./#demo"
+    },
+    {
+      "name": "离线设置",
+      "url": "./#install"
+    }
+  ]
+}
