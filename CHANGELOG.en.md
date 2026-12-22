@@ -2,6 +2,14 @@
 
 [简体中文](./CHANGELOG.md) · **English**　|　[User guide](./README.en.md) · [Open the app](https://3496467457-code.github.io/Jano-s-Transfer/?lang=en)
 
+## v2.3.0 · A clue in the stars
+
+- Conan and Shin-chan examine a star on their manuscript. The characters are larger on phones, with the same amount of room to edit. A dotted trail appears next to the title when space permits.
+- Clear the editor to see a little notepad, magnifying glass and crayon in the preview. Select **Try an example** to bring back the crayon puzzle.
+- The web and offline editions use a lossless WebP illustration about 55% smaller than the previous image. The artwork stays out of copied text and downloads. To hide it, choose **Focus mode** or **Minimal theme** under **Tools**.
+
+**Updating**　Keep your bookmark. If you still see an older version, save your work and check **Tools → Install and offline**. When the update is ready, close all Jano tabs and app windows, then reopen Jano.
+
 ## v2.2.0 · Switch between English and Chinese
 
 - Use **EN** or **中文** in the top bar to switch without reloading. The editor, preview, cleanup, layout, equation checks, offline messages and help are available in both languages.

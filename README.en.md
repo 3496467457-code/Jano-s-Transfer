@@ -2,7 +2,7 @@
 <h1 align="center">Jano's Transfer</h1>
 <p align="center"><a href="./README.md">简体中文</a>　·　<strong>English</strong></p>
 <p align="center">Paste an AI answer or Markdown. Copy formatted text or download a Word document or PDF with equations and tables.<br>No account required. Your browser converts the document on your device.</p>
-<p align="center"><a href="https://3496467457-code.github.io/Jano-s-Transfer/?lang=en"><strong>Open the app</strong></a>　·　<a href="https://3496467457-code.github.io/Jano-s-Transfer/?lang=en#demo">Try the lab report demo</a>　·　<a href="https://3496467457-code.github.io/Jano-s-Transfer/?lang=en#install">Install and use offline</a>　·　<a href="./CHANGELOG.en.md">What’s new in v2.2.0</a></p>
+<p align="center"><a href="https://3496467457-code.github.io/Jano-s-Transfer/?lang=en"><strong>Open the app</strong></a>　·　<a href="https://3496467457-code.github.io/Jano-s-Transfer/?lang=en#demo">Try the lab report demo</a>　·　<a href="https://3496467457-code.github.io/Jano-s-Transfer/?lang=en#install">Install and use offline</a>　·　<a href="./CHANGELOG.en.md">What’s new in v2.3.0</a></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="preview-dark-en.png">
@@ -113,3 +113,5 @@ Save your work before updating. Open **Tools → Install and offline → Check f
 Report issues on [GitHub Issues](https://github.com/3496467457-code/Jano-s-Transfer/issues). Include your device, browser, app version, steps and expected result. Please use a small, anonymized example. Remove names, account details and private documents before posting publicly.
 
 This repository contains the static files served by GitHub Pages. Jano uses [markdown-it](https://github.com/markdown-it/markdown-it), [MathJax](https://github.com/mathjax/MathJax), [math-omml](https://www.npmjs.com/package/@quirekit/math-omml), [PDFKit](https://github.com/foliojs/pdfkit), [PDF.js](https://github.com/mozilla/pdf.js) and [fflate](https://github.com/101arrowz/fflate). PDFs use Noto Sans SC and Noto Serif SC. The site’s `index.html` includes third-party library and font notices.
+
+The header is unofficial fan art created with ImageGen using [YTV’s Conan profile](https://www.ytv.co.jp/conan/character/conan/) and the [Crayon Shin-chan character guide](https://www.shinchan-app.jp/about/index2.php) as visual references. The artwork ships with the app and appears only in the interface.

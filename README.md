@@ -2,7 +2,7 @@
 <h1 align="center">Jano's Transfer</h1>
 <p align="center"><strong>简体中文</strong>　·　<a href="./README.en.md">English</a></p>
 <p align="center">粘贴 AI 回答或 Markdown，复制排好版的文字，或下载带公式和表格的 Word 与 PDF。<br>无需注册，文档在浏览器本地转换。</p>
-<p align="center"><a href="https://3496467457-code.github.io/Jano-s-Transfer/?lang=zh"><strong>打开网页版</strong></a>　·　<a href="https://3496467457-code.github.io/Jano-s-Transfer/?lang=zh#demo">试做实验报告</a>　·　<a href="https://3496467457-code.github.io/Jano-s-Transfer/?lang=zh#install">安装与离线</a>　·　<a href="./CHANGELOG.md">v2.2.0 更新记录</a></p>
+<p align="center"><a href="https://3496467457-code.github.io/Jano-s-Transfer/?lang=zh"><strong>打开网页版</strong></a>　·　<a href="https://3496467457-code.github.io/Jano-s-Transfer/?lang=zh#demo">试做实验报告</a>　·　<a href="https://3496467457-code.github.io/Jano-s-Transfer/?lang=zh#install">安装与离线</a>　·　<a href="./CHANGELOG.md">v2.3.0 更新记录</a></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="preview-dark.png">
@@ -113,3 +113,5 @@ Word 使用设备上安装的字体，PDF 使用内嵌字体。需要固定分�
 欢迎在 [GitHub Issues](https://github.com/3496467457-code/Jano-s-Transfer/issues) 反馈问题。请写明设备、浏览器、版本、操作步骤和预期结果，附一小段能复现问题的脱敏示例。公开反馈前请移除姓名、账号和私人文档内容。
 
 本仓库存放 GitHub Pages 的静态发布文件。文档转换使用 [markdown-it](https://github.com/markdown-it/markdown-it)、[MathJax](https://github.com/mathjax/MathJax)、[math-omml](https://www.npmjs.com/package/@quirekit/math-omml)、[PDFKit](https://github.com/foliojs/pdfkit)、[PDF.js](https://github.com/mozilla/pdf.js) 和 [fflate](https://github.com/101arrowz/fflate)。PDF 使用 Noto Sans SC 和 Noto Serif SC。站点入口文件包含第三方组件及字体的许可声明。
+
+页头是用 ImageGen 重新绘制的非官方同人插画，人物造型参考[读卖电视台的江户川柯南介绍](https://www.ytv.co.jp/conan/character/conan/)和[《蜡笔小新》角色页](https://www.shinchan-app.jp/about/index2.php)。插画随站点提供，只用于界面。
