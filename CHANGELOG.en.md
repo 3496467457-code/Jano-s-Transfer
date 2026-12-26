@@ -2,6 +2,16 @@
 
 [简体中文](./CHANGELOG.md) · **English**　|　[User guide](./README.en.md) · [Open the app](https://3496467457-code.github.io/Jano-s-Transfer/?lang=en)
 
+## v2.3.1 · Themes and examples
+
+- New users start on Plain Desk with a blank editor. The cool setting uses a white background in light mode.
+- The palette switches between Plain Desk, Duo, Conan and Shin-chan. Each individual theme has a warm and a cool scene, with the subjects beside the title and the edges fading above the editor. The Duo theme keeps the original magnifying glass and star.
+- All themes offer the same four general examples. The character themes add Conan’s case file, Shin-chan’s creative checklist or the duo’s crayon puzzle as the first item.
+- The sliders open Tools. Check equations now uses a line icon with a sigma and a check mark. The English Tools and Examples menus stay on-screen in narrow windows.
+- The browser remembers your theme and color temperature. Dark mode is independent. Switching themes preserves your own text, file name and layout settings.
+
+**Updating**　Save your work, open [Install and offline](https://3496467457-code.github.io/Jano-s-Transfer/?lang=en#install) and choose **Check for updates**. Once the update is ready, close every Jano tab and app window, then reopen the same address. You can keep your site data.
+
 ## v2.3.0 · A clue in the stars
 
 - Conan and Shin-chan examine a star on their manuscript. The characters are larger on phones, with the same amount of room to edit. A dotted trail appears next to the title when space permits.

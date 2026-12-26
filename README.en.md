@@ -2,18 +2,19 @@
 <h1 align="center">Jano's Transfer</h1>
 <p align="center"><a href="./README.md">简体中文</a>　·　<strong>English</strong></p>
 <p align="center">Paste an AI answer or Markdown. Copy formatted text or download a Word document or PDF with equations and tables.<br>No account required. Your browser converts the document on your device.</p>
-<p align="center"><a href="https://3496467457-code.github.io/Jano-s-Transfer/?lang=en"><strong>Open the app</strong></a>　·　<a href="https://3496467457-code.github.io/Jano-s-Transfer/?lang=en#demo">Try the lab report demo</a>　·　<a href="https://3496467457-code.github.io/Jano-s-Transfer/?lang=en#install">Install and use offline</a>　·　<a href="./CHANGELOG.en.md">What’s new in v2.3.0</a></p>
+<p align="center"><a href="https://3496467457-code.github.io/Jano-s-Transfer/?lang=en"><strong>Open the app</strong></a>　·　<a href="https://3496467457-code.github.io/Jano-s-Transfer/?lang=en#demo">Try the lab report demo</a>　·　<a href="https://3496467457-code.github.io/Jano-s-Transfer/?lang=en#install">Install and use offline</a>　·　<a href="./CHANGELOG.en.md">What’s new in v2.3.1</a></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="preview-dark-en.png">
   <img src="preview-desktop-en.png" alt="Markdown for a probability puzzle on the left and a formatted fraction, bold text and a results table on the right">
 </picture>
+<p align="center"><sub>The screenshot shows the Duo theme. Your first visit opens Plain Desk with a blank editor.</sub></p>
 
 ## Start with an AI answer
 
 **Language**　Choose **EN** or **中文** in the top bar. Jano remembers your choice on this device when storage is available. A shared link can open a specific language for one visit. The default follows your browser’s first supported language, then falls back to Chinese. Switching languages changes the interface and untouched examples. Your writing, file name and saved draft stay as you left them.
 
-1. **Paste your text.** Click **Paste** or press Ctrl+V / ⌘V. Your first paste replaces the sample. You can also drop in a `.md` or `.txt` file or a local image.
+1. **Paste your text.** Click **Paste** or press Ctrl+V / ⌘V. Pasting replaces an untouched example. You can also drop in a `.md` or `.txt` file or a local image.
 2. **Clean it up.** Open **Clean up**, compare **Source** with **Cleaned**, and choose which greetings, citation markers and extra blank lines to remove. Click **Apply cleanup**. To combine several answers, open the arrow beside **Paste** and choose **Append to end**.
 3. **Choose what to keep.** The buttons at the bottom act on the entire document. For just one paragraph, table or equation, click it in the preview or select text, then use the floating menu.
 
@@ -26,6 +27,21 @@
 | One table or passage | Click a table or select text, then use **Export** in the floating menu for Word, PDF or TXT |
 | The LaTeX for one equation | Click the equation, then **LaTeX**. The result omits the surrounding delimiters |
 | A document you can edit on another device | Open the arrow beside Copy and select **Save Markdown (.md)**. Local images are embedded in the file. Import it on the other device |
+
+## Choose a theme and try an example
+
+Pick a theme from the palette in the top bar, then choose **Warm** or **Cool**. The moon button controls dark mode separately. Your browser remembers these settings. Switching themes preserves your writing, file name and layout settings. The header artwork stays out of copied and exported documents.
+
+| Theme | Cool | Warm | Featured example |
+| --- | --- | --- | --- |
+| Plain Desk | White background in light mode | Warm paper | Starts blank |
+| Duo | Magnifying glass and star | Magnifying glass and star | Shin-chan’s crayon puzzle |
+| Conan | Kaito Kid and Conan | Ran and Conan in a wheat field | Conan’s case file |
+| Shin-chan | A snowy walk with Shiro | Fishing with Dad | Shin-chan’s creative checklist |
+
+Every theme includes **Equations and tables**, **Pendulum lab report**, **Notes and tasks**, and **Code and quotes** under **Examples**. The three character themes put their own example first. To explore the layout while keeping your current document open, try the [guided demo](https://3496467457-code.github.io/Jano-s-Transfer/?lang=en#demo).
+
+If the header is hidden, check **Focus mode** and **Minimal theme** under **Tools**.
 
 ### Try one equation three ways
 
@@ -61,14 +77,14 @@ Plain text turns `$x^2$` into x². Clicking the equation and choosing **LaTeX** 
 ## On your phone
 
 <p align="center">
-  <img src="preview-mobile-en.png" width="30%" alt="Rich text on a phone">
+  <img src="preview-mobile-en.png" width="30%" alt="Conan’s case file in the warm theme on a phone">
   <img src="preview-demo-en.png" width="30%" alt="Lab report demo on a phone">
-  <img src="preview-mobile-dark-en.png" width="30%" alt="Mobile dark mode">
+  <img src="preview-mobile-dark-en.png" width="30%" alt="Shin-chan’s creative checklist with cool colors in dark mode">
 </p>
 
 <p align="center"><a href="https://3496467457-code.github.io/Jano-s-Transfer/?lang=en"><img src="preview-phone-qr.png" width="164" alt="QR code for the Jano's Transfer web app"></a><br><a href="https://3496467457-code.github.io/Jano-s-Transfer/?lang=en">Scan to use your preferred language or tap here for English</a></p>
 
-Tap **Input**, **Rich text**, **Plain text** or **PDF** to change views. The four-square icon at the top right opens **Tools**. Choose **Share document**, prepare the file and select **Share**. If sharing is unavailable, download the file first.
+Tap **Input**, **Rich text**, **Plain text** or **PDF** to change views. The sliders at the top right open **Tools**. The palette beside them opens **Theme**. For Word compatibility, choose **Tools → Check equations**, marked with a sigma and a check mark. To send a document, choose **Tools → Share document**, prepare the file and select **Share**. If sharing is unavailable, download the file first.
 
 - **iPhone / iPad**　In Safari, choose Share → Add to Home Screen. Enable Open as Web App if available.
 - **Android**　In Chrome, open the menu and select Install app or Add to Home screen.
@@ -114,4 +130,4 @@ Report issues on [GitHub Issues](https://github.com/3496467457-code/Jano-s-Trans
 
 This repository contains the static files served by GitHub Pages. Jano uses [markdown-it](https://github.com/markdown-it/markdown-it), [MathJax](https://github.com/mathjax/MathJax), [math-omml](https://www.npmjs.com/package/@quirekit/math-omml), [PDFKit](https://github.com/foliojs/pdfkit), [PDF.js](https://github.com/mozilla/pdf.js) and [fflate](https://github.com/101arrowz/fflate). PDFs use Noto Sans SC and Noto Serif SC. The site’s `index.html` includes third-party library and font notices.
 
-The header is unofficial fan art created with ImageGen using [YTV’s Conan profile](https://www.ytv.co.jp/conan/character/conan/) and the [Crayon Shin-chan character guide](https://www.shinchan-app.jp/about/index2.php) as visual references. The artwork ships with the app and appears only in the interface.
+The duo header is unofficial fan art created with ImageGen using [YTV’s Conan profile](https://www.ytv.co.jp/conan/character/conan/) and the [Crayon Shin-chan character guide](https://www.shinchan-app.jp/about/index2.php) as visual references. The individual themes use four separately supplied images. All header art appears only in the interface.

@@ -2,18 +2,19 @@
 <h1 align="center">Jano's Transfer</h1>
 <p align="center"><strong>简体中文</strong>　·　<a href="./README.en.md">English</a></p>
 <p align="center">粘贴 AI 回答或 Markdown，复制排好版的文字，或下载带公式和表格的 Word 与 PDF。<br>无需注册，文档在浏览器本地转换。</p>
-<p align="center"><a href="https://3496467457-code.github.io/Jano-s-Transfer/?lang=zh"><strong>打开网页版</strong></a>　·　<a href="https://3496467457-code.github.io/Jano-s-Transfer/?lang=zh#demo">试做实验报告</a>　·　<a href="https://3496467457-code.github.io/Jano-s-Transfer/?lang=zh#install">安装与离线</a>　·　<a href="./CHANGELOG.md">v2.3.0 更新记录</a></p>
+<p align="center"><a href="https://3496467457-code.github.io/Jano-s-Transfer/?lang=zh"><strong>打开网页版</strong></a>　·　<a href="https://3496467457-code.github.io/Jano-s-Transfer/?lang=zh#demo">试做实验报告</a>　·　<a href="https://3496467457-code.github.io/Jano-s-Transfer/?lang=zh#install">安装与离线</a>　·　<a href="./CHANGELOG.md">v2.3.1 更新记录</a></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="preview-dark.png">
   <img src="preview-desktop.png" alt="左侧输入 Markdown，右侧预览蜡笔谜题的分式、加粗文字和概率表格">
 </picture>
+<p align="center"><sub>图中为双人主题。首次打开时，简洁默认界面会留出空白编辑区。</sub></p>
 
 ## 从一段回答开始
 
 **切换语言**　点顶部的 **EN** 或 **中文**。浏览器允许存储时会记住你的选择。指定语言的分享链接仅对本次访问生效。首次访问默认跟随浏览器里优先的中文或英文，若都没有则使用中文。切换只影响界面和未编辑的示例，已输入的正文、自定义文件名和草稿均会保留。
 
-1. **粘贴原文。** 复制 AI 回答，点「粘贴」或按 Ctrl+V / ⌘V。第一次粘贴会替换初始示例。也可以拖入 `.md`、`.txt` 文件或本机图片。
+1. **粘贴原文。** 复制 AI 回答，点「粘贴」或按 Ctrl+V / ⌘V。如果正在查看未编辑的示例，粘贴会直接替换示例。也可以拖入 `.md`、`.txt` 文件或本机图片。
 2. **整理内容。** 点「清洗」，对照「原文」和「清洗后」，确认要去掉的客套话、引用标记和多余空行，再点「应用清洗」。想合并几轮回答，先在「粘贴」旁的箭头里选「追加到末尾」。
 3. **选择去向。** 底部按钮处理全文。只要一段话、一张表或一条公式时，在预览中点选或框选，再用浮动菜单复制或导出。
 
@@ -26,6 +27,21 @@
 | 单独一张表或一段文字 | 点选表格或框选文字，点浮动菜单的「导出」，选择 Word、PDF 或 TXT |
 | 一条公式的 LaTeX 源码 | 点预览中的公式，再点「LaTeX」。复制结果不含两侧的分隔符 |
 | 换台设备继续编辑的原稿 | 点复制按钮旁的箭头，选「保存原文 .md」。本机图片会嵌入文件，换设备后重新导入 |
+
+## 选择主题和示例
+
+点顶栏的调色盘选主题，再选「暖色」或「冷色」。月亮按钮单独控制深色模式。浏览器会记住上次的选择。切换主题时，已编辑的正文、文件名和排版设置都会保留。页头图片不会随文档复制或导出。
+
+| 主题 | 冷色 | 暖色 | 专属示例 |
+| --- | --- | --- | --- |
+| 简洁默认 | 纯白背景（浅色模式） | 暖色纸面 | 编辑区留空 |
+| 双人主题 | 放大镜与小星星 | 放大镜与小星星 | 小新的蜡笔谜题 |
+| 柯南主题 | 怪盗基德与柯南 | 小兰与柯南在麦田 | 柯南的案件档案 |
+| 小新主题 | 雪夜遛小白 | 父子钓鱼 | 小新的创作清单 |
+
+所有主题的「示例」菜单都提供**数学公式与表格、单摆实验报告、笔记与任务清单、代码与引用**。三个角色主题各有一个专属示例，排在菜单第一项。想在保留当前正文的同时看看排版效果，可以打开[使用演示](https://3496467457-code.github.io/Jano-s-Transfer/?lang=zh#demo)。
+
+若看不到页头，可在「工具」中检查「专注模式」和「简约主题」是否开启。
 
 ### 试试同一条公式的三种用法
 
@@ -61,14 +77,14 @@
 ## 手机上使用
 
 <p align="center">
-  <img src="preview-mobile.png" width="30%" alt="手机富文本预览">
+  <img src="preview-mobile.png" width="30%" alt="手机上用柯南暖色主题预览案件档案">
   <img src="preview-demo.png" width="30%" alt="手机实验报告演示">
-  <img src="preview-mobile-dark.png" width="30%" alt="手机深色模式">
+  <img src="preview-mobile-dark.png" width="30%" alt="深色模式下用小新冷色主题预览创作清单">
 </p>
 
 <p align="center"><a href="https://3496467457-code.github.io/Jano-s-Transfer/?lang=zh"><img src="preview-phone-qr.png" width="164" alt="扫码打开 Jano's Transfer 网页版"></a><br><a href="https://3496467457-code.github.io/Jano-s-Transfer/?lang=zh">手机扫码或点这里打开</a></p>
 
-轻点「输入」「富文本」「纯文本」「PDF」切换视图。右上角的四格图标是「工具」。要把文档发给别人，选「工具 → 分享文档」，准备好文件后点「系统分享」。如果浏览器不支持分享，可以先下载。
+轻点「输入」「富文本」「纯文本」「PDF」切换视图。右上角的滑杆图标打开「工具」，旁边的调色盘切换主题。在「工具」中点带有求和符号和对勾的「公式检查」，可查看每条公式在 Word 中的兼容性。要发给别人，选「工具 → 分享文档」，准备好文件后点「系统分享」。如果浏览器不支持分享，可以先下载。
 
 - **iPhone / iPad**　用 Safari 打开网站，点「分享 → 添加到主屏幕」。如有「作为网页 App 打开」，请开启后添加。
 - **安卓**　用 Chrome 打开网站，在菜单选择「安装应用」或「添加到主屏幕」。
@@ -114,4 +130,4 @@ Word 使用设备上安装的字体，PDF 使用内嵌字体。需要固定分�
 
 本仓库存放 GitHub Pages 的静态发布文件。文档转换使用 [markdown-it](https://github.com/markdown-it/markdown-it)、[MathJax](https://github.com/mathjax/MathJax)、[math-omml](https://www.npmjs.com/package/@quirekit/math-omml)、[PDFKit](https://github.com/foliojs/pdfkit)、[PDF.js](https://github.com/mozilla/pdf.js) 和 [fflate](https://github.com/101arrowz/fflate)。PDF 使用 Noto Sans SC 和 Noto Serif SC。站点入口文件包含第三方组件及字体的许可声明。
 
-页头是用 ImageGen 重新绘制的非官方同人插画，人物造型参考[读卖电视台的江户川柯南介绍](https://www.ytv.co.jp/conan/character/conan/)和[《蜡笔小新》角色页](https://www.shinchan-app.jp/about/index2.php)。插画随站点提供，只用于界面。
+双人主题的页头是用 ImageGen 绘制的非官方同人插画，人物造型参考[读卖电视台的江户川柯南介绍](https://www.ytv.co.jp/conan/character/conan/)和[《蜡笔小新》角色页](https://www.shinchan-app.jp/about/index2.php)。柯南和小新主题使用另行提供的四张场景图。所有页头图片只用于界面。
